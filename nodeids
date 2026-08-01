@@ -1,0 +1,10 @@
+[
+  "tests/test_main.py::test_add_expense",
+  "tests/test_main.py::test_delete_expense",
+  "tests/test_main.py::test_delete_expense_not_found",
+  "tests/test_main.py::test_duplicate_id_rejected",
+  "tests/test_main.py::test_filter_expenses_by_category",
+  "tests/test_main.py::test_total_expenses_by_category",
+  "tests/test_main.py::test_total_expenses_overall",
+  "tests/test_main.py::test_view_all_expenses"
+]
